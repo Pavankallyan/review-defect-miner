@@ -44,7 +44,7 @@ review-defect-miner/
 ├── requirements.txt
 ├── README.md
 ├── .github/workflows/ci.yml
-├── tests/                  # 26 pytest unit tests (preprocess + prioritize)
+├── tests/                  # 40 pytest unit tests (preprocess, prioritize, generator)
 ├── src/
 │   ├── generate_reviews.py # Synthetic dataset generator (seeded, reproducible)
 │   ├── preprocess.py       # Text cleaning + TF-IDF vectorizer
@@ -92,8 +92,9 @@ python src/prioritize.py
 
 ## Tests and CI
 
-The suite has 26 pytest unit tests covering text cleaning and vectorization
-(`src/preprocess.py`) and triage scoring (`src/prioritize.py`):
+The suite has 40 pytest unit tests covering text cleaning and vectorization
+(`src/preprocess.py`), triage scoring (`src/prioritize.py`), and the seeded
+synthetic dataset generator (`src/generate_reviews.py`):
 
 ```bash
 pip install -r requirements.txt
